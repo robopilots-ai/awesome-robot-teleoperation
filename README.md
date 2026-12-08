@@ -86,6 +86,7 @@ Entries are listed for what they do, not for who made them. No affiliate links. 
 - [Foxglove](https://foxglove.dev/) - Visualization and debugging for robotics logs and live data, including MCAP and ROS.
 - [Rerun](https://rerun.io/) - Open-source SDK and viewer for logging and replaying multimodal robot data ([code](https://github.com/rerun-io/rerun)).
 - [any4lerobot](https://github.com/Tavish9/any4lerobot) - Utilities for LeRobot, including converters between LeRobot, RLDS and other dataset formats.
+- [Kalanos](https://github.com/KalanosAI/kalanos) - Open-source CLI that checks LeRobot recordings for repeated camera frames and stalled signals before training.
 
 ## Datasets
 
