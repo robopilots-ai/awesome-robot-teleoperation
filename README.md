@@ -151,6 +151,7 @@ Teleoperation roles go by several titles: robot teleoperator, data collection op
 
 - [Teleop Latency Calculator](https://huggingface.co/spaces/robopilots-ai/teleop-latency-calculator) - Estimate round-trip latency from operator and robot locations, network and video pipeline, and see the control mode it supports per robot type.
 - [Teleoperation latency guide](https://www.robopilots.ai/guides/teleoperation-latency) - How much round-trip delay each kind of task tolerates, how to measure glass-to-glass latency and how to work around delay.
+- [Adaptive WebRTC video with rstream](https://rstream.io/guides/build-device-to-browser-webrtc-streaming-with-rstream) - Guide to streaming an onboard camera to a browser and using receiver feedback to adjust the encoder bitrate as link capacity changes.
 
 ## Related lists
 
